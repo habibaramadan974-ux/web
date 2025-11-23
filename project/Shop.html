@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+       body{
+        background-color: #1a1a1a;
+        color: white;
+       }
+
+       .site-header {
+  display: flex;
+  align-items: center;
+  padding: 24px 5vw;
+
+}
+
+.brand {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  font-size: 0.95rem;
+  margin-left: auto;
+}
+
+.nav-links a {
+  color: #b0b0b0;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+}
+
+
+.nav-links a.sign-in {
+  color: #111;
+  background-color: #f5f5f5;
+  padding: 10px 22px;
+  border-radius: 500px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: All 0.2s ease;
+}
+
+.sign-in:hover {
+    box-shadow: 0 0 10px 0 rgb(255, 255, 255);
+}
+
+
+
+       img{
+        border-radius: 30px;
+       }
+
+       .background{
+        position: relative;
+        text-align: center;
+    
+       }
+
+       .text{
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 100px;
+       }
+
+       .sale{
+        margin: 90px;
+        margin-top: 50px;
+        font-size: 20px;
+       }
+
+       .container{
+        display: flex;
+        gap: 90px;
+        margin: 90px;
+       }
+
+       .product{
+        display: flex;
+        gap: 90px;
+        margin: 90px;
+       }
+
+       .flowers{
+        margin: 90px;
+        bottom: 380px;
+        position: relative;
+       }
+
+       .site-footer {
+  border-top: 1px solid #1f1f1f;
+  padding: 40px 5vw 60px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-brand {
+  min-width: 200px;
+}
+
+.social-icons {
+  padding-top: 3rem;
+  display: flex;
+  gap: 15px;
+  margin-top: 12px;
+  color: #8c8c8c;
+  font-size: 0.9rem;
+}
+
+
+.social-icons img{
+  width: 25px;
+
+}
+
+.footer-columns {
+  display: flex;
+  gap: 10rem;
+}
+
+.footer-column{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.footer-column p {
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+
+.footer-column a {
+  color: #8c8c8c;
+  font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+     <header class="site-header">
+    <div class="brand">Art Gallery</div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Course</a>
+      <a href="#" class="active">Artist</a>
+      <a href="#">Blog</a>
+      <a href="#">About</a>
+      <a class="login-in" href="#">Login In</a>
+      <a class="sign-in" href="#">Sign In</a>
+    </nav>
+  </header>
+
+    <section>
+        <div class="background">
+            <img src="Background.jpg" alt="Art AShop">
+            <div class="text">Art Shop</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="sale">
+            <h1>on sale</h1>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="pearls">
+                <img src="pearls.jpg" alt="The Girl With Pearls" width="650" height="700">
+                <h2>The Girl With Pearls</h2>
+                <p>The story of a mysterious and fascinating work of art focusing on an unknown figure</p>
+            </div>
+            <div class="garden">
+                <img src="Fun.jpg" alt="Earthly Pleasure Park" width="550" height="700">
+                <h2>Earthly Pleasure Park</h2>
+                <p>It depicts the story of the world from creation to destruction, with the left wing portraying Paradise and the right wing Hell.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="product">
+            <div class="Still">
+            <img src="Nature.jpg" alt="Still Life" width="550" height="400">
+            <h2>Still Life</h2>
+            <p>A type of visual art consisting of depicting inanimate objects whather natural or man made carefully arranged by the artist</p>
+            </div>
+        <div class="night">
+            <img src="Night.jpg" alt="Night" width="650" height="800">
+            <h2>The Night</h2>
+            <p>The painting highlights the night sky dominated by swirling clouds</p>
+        </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="flowers">
+            <img src="Flowers.jpg" alt="Flowers" width="550" height="400">
+            <h2>Flowers</h2>
+            <p>An artwork inspired by the beauty of flowers colors give a feeling of comfort and freshness</p>
+        </div>
+    </section>
+    <hr>
+
+   <footer class="site-footer">
+    <div class="footer-brand">
+      <div class="brand">Art Gallery</div>
+      <div class="social-icons">
+        <a class="social-icon" href="https://www.facebook.com"><img src="facebook.jpg" alt="facebook icon"></a>
+        <a class="social-icon" href="http://www.instagram.com"><img src="instagram.jpg" alt="instgrams icon"></a>
+        <a class="social-icon" href="http://www.linkedin.com"><img src="linkedin.jpg" alt="Linkedin"></a>
+        <a class="social-icon" href="http://www.youtube.com"><img src="youtube.jpg" alt="youtube icon"></a>
+      </div>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-column">
+        <p>Topic</p>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+      </div>
+      <div class="footer-column">
+        <p>Topic</p>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+      </div>
+      <div class="footer-column">
+        <p>Topic</p>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+      </div>
+      <div class="footer-column">
+        <p>Topic</p>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+        <a href="#">Page</a>
+      </div>
+    </div>
+  </footer>
+  <p style="text-align: center; background-color: #2b2b2b; padding: 20px;">© 2025 Art Gallery</p>
+
+</body>
+</html>
